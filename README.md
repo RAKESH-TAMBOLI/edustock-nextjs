@@ -1,0 +1,2 @@
+# edustock-nextjs
+Trading website
